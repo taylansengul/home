@@ -31,7 +31,7 @@
     .box button { font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: none; border: 0; padding: 0.2rem 0; cursor: pointer; }
     .box button[aria-pressed="true"] { color: var(--accent, #8b3a1e); text-decoration: underline; text-underline-offset: 0.3em; }
     .box button:hover { color: var(--ink, #1a1a1a); }
-    .bc button.dim { opacity: 0.45; text-decoration: line-through; transition: opacity 0.4s; } /* gezen dalgada uçları bağlı tel yok */
+    .bc button.dim, #mGezen.dim { opacity: 0.45; text-decoration: line-through; transition: opacity 0.4s; } /* gezen dalgada uçları bağlı tel yok, uçları bağlı telde gezen dalga yok */
     .params { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: 0.4rem 1.8rem; }
     @media (max-width: 640px) { .params { grid-template-columns: 1fr; } }
     .params label { display: grid; grid-template-columns: 3.4em minmax(4rem, 1fr) 2.6em; align-items: center; gap: 0.6rem; }
@@ -225,7 +225,7 @@
         $('fStr').innerHTML = (S.target ? `<i>u</i> = ${f} ${n}<i>x</i> · cos <i>ωt</i>` : `<i>u</i> = ${f}(${n}<i>x</i> − <i>ωt</i>)`) + dom;
         $('omega').innerHTML = `<i>ω</i> = <i>nc</i> = ${num(omega())}`;
       };
-      const label = () => { formulas(); $('stRing').hidden = !isRing(); $('stStr').hidden = isRing(); ['bD', 'bN'].forEach(b => $(b).classList.toggle('dim', !S.target)); [['bP', 'P'], ['bS', 'S'], ['bD', 'D'], ['bN', 'N']].forEach(([b, v]) => $(b).setAttribute('aria-pressed', S.bc === v ? 'true' : 'false')); $('note').innerHTML = NOTE[S.target]; $('mGezen').setAttribute('aria-pressed', S.target ? 'false' : 'true'); $('mDuran').setAttribute('aria-pressed', S.target ? 'true' : 'false'); };
+      const label = () => { formulas(); $('stRing').hidden = !isRing(); $('stStr').hidden = isRing(); ['bD', 'bN'].forEach(b => $(b).classList.toggle('dim', !S.target)); $('mGezen').classList.toggle('dim', isPinned());[['bP', 'P'], ['bS', 'S'], ['bD', 'D'], ['bN', 'N']].forEach(([b, v]) => $(b).setAttribute('aria-pressed', S.bc === v ? 'true' : 'false')); $('note').innerHTML = NOTE[S.target]; $('mGezen').setAttribute('aria-pressed', S.target ? 'false' : 'true'); $('mDuran').setAttribute('aria-pressed', S.target ? 'true' : 'false'); };
       const setMode = v => { S.target = v; label(); if (reduced) { S.m = v; requestAnimationFrame(frame); } };
       // Kuşlar hızlı oynar, tıklama yüksekliğe bakmaz: halkada en yakın açı, telde en yakın sütun seçilir.
       const hit = (w, x, y) => {
