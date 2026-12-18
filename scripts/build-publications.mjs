@@ -247,8 +247,10 @@ function renderPage(publications, preprints, language) {
   <nav aria-label="${isTurkish ? "Ana menü" : "Primary navigation"}">
     <ul class="nav-links">
       <li><a href="${isTurkish ? "tr.html" : "index.html"}">${strings.home}</a></li>
+      <li><a href="${isTurkish ? "yayinlar.html" : "publications.html"}" aria-current="page">${isTurkish ? "Yayınlar" : "Publications"}</a></li>
       <li><a href="${isTurkish ? "dersler.html" : "teaching.html"}">${strings.teaching}</a></li>
-      <li><a class="language-link" href="${strings.languageHref}" hreflang="${isTurkish ? "en" : "tr"}">${strings.languageLabel}</a></li>
+      <li><a href="yazilar.html"${isTurkish ? "" : ' lang="tr" hreflang="tr"'}>Notlar</a></li>
+      <li><a class="language-link" href="${strings.languageHref}" lang="${isTurkish ? "en" : "tr"}" hreflang="${isTurkish ? "en" : "tr"}">${strings.languageLabel}</a></li>
     </ul>
   </nav>
   <main class="container publications-page" id="main-content">
