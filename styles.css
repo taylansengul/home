@@ -101,7 +101,7 @@ nav {
   color: var(--muted);
   font-family: var(--mono);
   font-weight: var(--mono-weight);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.05em;
   text-decoration: none;
   text-transform: uppercase;
@@ -113,18 +113,13 @@ nav {
 }
 
 .nav-links .language-link {
-  padding: 0.2rem 0.58rem;
-  border: 1px solid var(--accent);
-  border-radius: 2px;
-  background: var(--accent);
-  color: var(--on-accent);
-  font-weight: 400;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .nav-links .language-link:hover {
-  border-color: var(--accent-dark);
-  background: var(--accent-dark);
-  color: var(--on-accent);
+  color: var(--accent-dark);
 }
 
 .container {
@@ -151,7 +146,7 @@ nav {
 .eyebrow {
   margin: 0 0 0.25rem;
   color: var(--accent);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
 }
 
 .hero h1 {
@@ -164,7 +159,7 @@ nav {
 .position {
   margin: 0 0 1.05rem;
   color: var(--muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
 }
 
 .position a {
@@ -195,7 +190,7 @@ nav {
 
 .button-links a {
   color: var(--accent);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.035em;
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -219,7 +214,7 @@ section {
   color: var(--accent);
   font-family: var(--mono);
   font-weight: var(--mono-weight);
-  font-size: 0.73rem;
+  font-size: 0.75rem;
   font-weight: 400;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -259,7 +254,7 @@ section {
 .publication-year {
   padding-top: 0.18rem;
   color: var(--muted);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
 }
 
 .publication-title {
@@ -302,7 +297,7 @@ section {
   color: var(--muted);
   font-family: var(--mono);
   font-weight: var(--mono-weight);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -316,7 +311,7 @@ section {
   color: var(--muted);
   font-family: var(--mono);
   font-weight: var(--mono-weight);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   line-height: 1.8;
 }
 
@@ -341,7 +336,7 @@ section {
   color: var(--accent);
   font-family: var(--mono);
   font-weight: var(--mono-weight);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-style: normal;
   letter-spacing: 0.04em;
   text-decoration: none;
@@ -390,14 +385,14 @@ section {
 
 .link-row-label {
   color: var(--muted);
-  font-size: 0.63rem;
+  font-size: 0.75rem;
 }
 
 .link-tag {
   display: inline-block;
   padding: 0.15em 0;
   color: var(--muted);
-  font-size: 0.67rem;
+  font-size: 0.75rem;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
@@ -418,7 +413,7 @@ section {
   cursor: pointer;
   font-family: var(--mono);
   font-weight: var(--mono-weight);
-  font-size: 0.63rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   list-style: none;
@@ -491,7 +486,7 @@ section {
   padding-top: 0.2rem;
   font-family: var(--mono);
   font-weight: var(--mono-weight);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted);
@@ -532,7 +527,7 @@ footer {
   color: var(--muted);
   font-family: var(--mono);
   font-weight: var(--mono-weight);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
 }
 
 footer p {
@@ -668,5 +663,5 @@ footer p {
   margin-top: 2.5rem;
   font-family: var(--mono);
   font-weight: var(--mono-weight);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
 }
