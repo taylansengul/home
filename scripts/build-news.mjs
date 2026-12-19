@@ -99,6 +99,7 @@ function archivePage(entries, lang) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=IBM+Plex+Mono:wght@300;400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z5RM2NXW48"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -126,9 +127,6 @@ function archivePage(entries, lang) {
     <section aria-label="${s.older}">
 ${list(entries, lang, "      ")}
     </section>
-    <footer>
-      <p><a href="mailto:taylan.sengul@marmara.edu.tr">taylan.sengul@marmara.edu.tr</a> · ${s.location}</p>
-    </footer>
   </main>
   <script src="motif.js" defer></script>
 </body>
