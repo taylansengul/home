@@ -552,6 +552,14 @@ footer p {
 }
 
 @media (max-width: 420px) {
+  .nav-links {
+    gap: 0.35rem 0.6rem;
+  }
+
+  .nav-links a {
+    letter-spacing: 0.02em;
+  }
+
   .news-list li {
     grid-template-columns: 1fr;
     gap: 0.25rem;

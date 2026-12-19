@@ -70,8 +70,8 @@
       <fieldset class="box params"><legend>Parametreler</legend><label><span><i style="text-transform:none">n</i></span><input type="range" id="pn" min="1" max="6" step="1" value="3"><output id="on">3</output></label><label><span>Hız <i style="text-transform:none">c</i></span><input type="range" id="pc" min="-2" max="2" step="0.05" value="1"><output id="oc">1.00</output></label><label><span>Kuş</span><input type="range" id="pN" min="4" max="40" step="1" value="20"><output id="oN">20</output></label><span class="omega" id="omega"></span></fieldset></div>
     <p class="trace-note" id="note"></p>
     <div class="stages" id="stages" role="img" aria-label="Halka tel ya da gitar teli üzerinde kuşlar; dalga gezen ya da duran. Bir kuşa tıklayınca seçilir ya da bırakılır.">
-      <div class="stage" id="stRing" hidden><canvas id="ring"></canvas><p class="formula" id="fRing"></p><canvas id="ringTrace" class="trace"></canvas></div>
-      <div class="stage" id="stStr"><canvas id="str"></canvas><p class="formula" id="fStr"></p><canvas id="strTrace" class="trace"></canvas></div>
+      <div class="stage" id="stRing" hidden><canvas id="ring" role="img" aria-label="Halka tel üzerinde kuşlar: dalga animasyonu"></canvas><p class="formula" id="fRing"></p><canvas id="ringTrace" class="trace" role="img" aria-label="Seçilen kuşların zamana göre yükseklik izi"></canvas></div>
+      <div class="stage" id="stStr"><canvas id="str" role="img" aria-label="Gitar teli üzerinde kuşlar: dalga animasyonu"></canvas><p class="formula" id="fStr"></p><canvas id="strTrace" class="trace" role="img" aria-label="Seçilen kuşların zamana göre yükseklik izi"></canvas></div>
     </div>
     <script>
     (() => {

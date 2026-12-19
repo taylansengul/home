@@ -267,16 +267,17 @@ ${strings.researchLines}
     </section>
 ${preprints.length > 0 ? `    <section class="preprints" aria-labelledby="preprints-heading">
       <h2 id="preprints-heading">${strings.preprints}</h2>
-      <p class="section-intro">${strings.preprintsIntro}</p>
       <ol class="publication-list full-publication-list" reversed start="${preprints.length}">
 ${preprints.map(preprintMarkup).join("\n")}
       </ol>
     </section>
-    <h2 id="articles-heading">${strings.articles}</h2>
+    <section class="articles" aria-labelledby="articles-heading">
+      <h2 id="articles-heading">${strings.articles}</h2>
 ` : ""}    <ol class="publication-list full-publication-list" reversed start="${publications.length}">
 ${publications.map(publicationMarkup).join("\n")}
     </ol>
-    <footer>
+${preprints.length > 0 ? `    </section>
+` : ""}    <footer>
       <p><a href="mailto:taylan.sengul@marmara.edu.tr">taylan.sengul@marmara.edu.tr</a> · ${strings.footerLocation}</p>
     </footer>
   </main>
