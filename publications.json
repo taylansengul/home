@@ -247,6 +247,15 @@
   ],
   "preprints": [
     {
+      "number": 5,
+      "authors": "Şengül, Taylan",
+      "title": "Mean densities and wave selection at the conserved-Hopf onset of the nonreciprocal Cahn-Hilliard model.",
+      "journal": "arXiv preprint",
+      "details": "2612.35708",
+      "year": 2026,
+      "doi": null
+    },
+    {
       "number": 4,
       "authors": "Şengül, Taylan, Burhan Tiryakioğlu, and Esmanur Yıldız Akıl",
       "title": "Transition dynamics in general two-component reaction-diffusion systems.",
